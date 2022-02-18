@@ -17,4 +17,4 @@ Here are the steps in more detail:
 1. Instructions for `Sign()`:
     1. Load the container with `Container.open()`, pass the full container file path from the user session as argument.
     1. `container.signatures()` contains the list of signatures, find the signature object whose ID equals the signature ID from the user session.
-    1. Continue as lines #147 -  #150 of [`webSign()`](https://github.com/open-eid/libdigidocpp/blob/master/examples/DigiDocCSharp/Program.cs#L147-L150). Convert the signature from Base64 to bytes and call `signature.setSignatureValue()` with the bytes.
+    1. Continue as in lines #147 -  #150 of [`webSign()`](https://github.com/open-eid/libdigidocpp/blob/master/examples/DigiDocCSharp/Program.cs#L147-L150). Convert the signature from Base64 to bytes and call `signature.setSignatureValue()` with the bytes.
