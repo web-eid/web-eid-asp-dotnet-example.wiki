@@ -2,9 +2,7 @@ You have to use the [C# bindings of the `libdigidocpp` library](https://github.c
 
 For better or worse, there is no support for in-memory serialization of the digital signature container objects, you have to use full file system paths when creating or opening a digital signature container. So instead of the object, you have to keep the full path to the container file in the user session. Be careful with race conditions and unintended file access.
 
-In general, you should follow the [`DigiDocCSharp.Program.webSign()`](https://github.com/open-eid/libdigidocpp/blob/master/examples/DigiDocCSharp/Program.cs#L125) example. 
-
-Digital signing is a two-step process: preparing the container and attaching the signature to it.
+In general, you should follow the [`DigiDocCSharp.Program.webSign()`](https://github.com/open-eid/libdigidocpp/blob/master/examples/DigiDocCSharp/Program.cs#L125) example. Digital signing is a two-step process: preparing the container and attaching the signature to it.
 
 Here are the steps in more detail:
 1. Using `web-eid.js`, get the certificate and supported signature algorithms, send them to the back end with HTTP POST and pass them through the ASP.NET Web API layer into `Prepare()`.
