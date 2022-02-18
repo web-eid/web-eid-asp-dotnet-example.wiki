@@ -1,5 +1,3 @@
-# How to implement digital signing in a .NET web application back end
-
 You have to use the C# bindings of the `libdigidocpp` library. `libdigidocpp` has a very different design from the popular DigiDoc4j Java library due to different third party libraries and framework constraints.
 
 For better or worse, there is no support for in-memory serialization of the digital signature container objects, you have to use full file system paths when creating or opening a digital signature container. So instead of the object, you have to keep the full path to the container file in the user session. Be careful with race conditions and unintended file access.
